@@ -27,14 +27,14 @@ export default function Cadastro() {
         >
         
                 {/* Logo centralizada */}
-                <View style={{ justifyContent: 'center', alignItems: 'center', marginBottom: 30 }}>
+                <View style={{ justifyContent: 'center', alignItems: 'center', marginBottom: 20 }}>
                     <Image source={require('../../assets/logoBeira.png')} style={style.logo} />
                 </View>
 
                 {/* Inputs */}
                 <View>
                     <View>
-                        <Image source={require('../../assets/email.png')} style={style.icon} />
+                        <Image source={require('../../assets/email.png')} style={style.icon2} />
                         <TextInput
                             placeholder="E-MAIL"
                             value={email}
@@ -45,7 +45,7 @@ export default function Cadastro() {
                     </View>
 
                     <View>
-                        <Image source={require('../../assets/usuario.png')} style={style.icon} />
+                        <Image source={require('../../assets/usuario.png')} style={style.icon2} />
                         <TextInput
                             placeholder="NOME DO USUÁRIO"
                             value={nomeUsuario}
@@ -56,7 +56,7 @@ export default function Cadastro() {
                     </View>
 
                     <View>
-                        <Image source={require('../../assets/phone.png')} style={style.icon} />
+                        <Image source={require('../../assets/phone.png')} style={style.icon2} />
                         <TextInput
                             placeholder="Telefone"
                             value={telefone}
@@ -67,7 +67,7 @@ export default function Cadastro() {
                     </View>
 
                     <View>
-                        <Image source={require('../../assets/interfaceCpf.png')} style={style.icon} />
+                        <Image source={require('../../assets/interfaceCpf.png')} style={style.icon2} />
                         <TextInput
                             placeholder="CPF"
                             value={cpf}
@@ -78,7 +78,7 @@ export default function Cadastro() {
                     </View>
 
                     <View>
-                        <Image source={require('../../assets/senha.png')} style={style.icon} />
+                        <Image source={require('../../assets/senha.png')} style={style.icon2} />
                         <TextInput
                             placeholder="SENHA"
                             value={criarSenha}

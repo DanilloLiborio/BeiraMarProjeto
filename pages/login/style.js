@@ -12,16 +12,19 @@ export const style= StyleSheet.create({
       justifyContent: 'center', 
       alignItems: 'center',     
       width: '100%',
+      color: 'white',
 },
 
     logo:{ 
         resizeMode: 'contain',
         minWidth: 120, 
-        maxWidth: 250, 
-        maxHeight: 250, 
+        maxWidth: 200, 
+        maxHeight: 200, 
         minHeight: 120, 
         borderRadius:100,
+        marginBottom: 40,
     },
+    
     
     
     input:{
@@ -31,23 +34,24 @@ export const style= StyleSheet.create({
         borderColor: 'white',
         padding: 8,
         marginTop: 10,
-        height:60,
+        height:50,
         width: 460,
         alignItems:'center',
         justifyContent:'center',
         margin: 10,
         textAlign: 'center',
-        fontSize: 25,   
+        fontSize: 20,   
         fontFamily: 'Montserrat-Regular'
     },
 
      
   icon: {
     left: 30,
-    width:40,
-    height:40,  
+    width:35,
+    height:35,  
     margin: 20,           
-    tintColor: '#aaa',
+    tintColor: '#ffffffff',
+
   },
 
 icon2: {
@@ -56,7 +60,7 @@ icon2: {
     width:30,
     height:30,  
     margin: 20,           
-    tintColor: '#aaa',
+    tintColor: '#ffffffff',
   },
 esqueci:{
     color:'white', 
@@ -105,4 +109,10 @@ itemContainer: {
   marginVertical: 5,
 },
 
+texts :{
+  color: 'white',
+  textDecorationColor: 'white',
+},
+
 })
+

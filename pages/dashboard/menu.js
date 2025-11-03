@@ -30,7 +30,7 @@ export default function Menu(){
                 </View>
                 <View style={style.itemContainer}>
                 <Image  source={require('../../assets/peixeLogo.png')} style={[style.icon, { padding: 5,}]}/>
-                <DrawerItem label="Controle"  onPress={() => navigation.navigate('Login')} style={{padding: 5}}/> 
+                <DrawerItem label="Controle"  onPress={() => navigation.navigate('Login')} style={[style.texts, {padding: 5}]}/> 
                 </View> 
 
                 <View style={style.itemContainer}>

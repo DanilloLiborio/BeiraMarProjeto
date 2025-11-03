@@ -8,7 +8,7 @@ import Login from './pages/login/index';
 import Cadastro from './pages/login/cadastroLogin';
 import RecuperarSenha from './pages/login/recuperacaoSenhaLogin';
 import ConfirmarSenha from './pages/login/confirmarSenha';
-
+import GerenciamentoPedidos from './pages/dashboard/gerenciamentopedidos';
 import Menu from './pages/dashboard/menu';
 
 const Stack = createNativeStackNavigator();
@@ -28,6 +28,7 @@ export default function App() {
         <Stack.Screen name="Cadastro" component={Cadastro} />
          <Stack.Screen name="RecuperarSenha" component={RecuperarSenha} />
          <Stack.Screen name="ConfirmarSenha" component={ConfirmarSenha} />
+         <Stack.Screen name="GerenciamentoPedidos" component={GerenciamentoPedidos} />
                   <Stack.Screen name="Menu" component={Menu} />
       </Stack.Navigator>
     </NavigationContainer>
